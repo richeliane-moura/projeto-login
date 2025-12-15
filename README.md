@@ -1,6 +1,6 @@
 # 💻 Tela de Login Responsiva
 
-Este é um projeto desenvolvido como exercício prático do curso **HTML5 e CSS3** do professor **Gustavo Guanabara** – [Curso em Vídeo](https://www.cursoemvideo.com/).
+Este é um projeto desenvolvido como exercício prático do curso **HTML5 e CSS3** do professor **Gustavo Guanabara**.
 
 O objetivo foi criar uma **tela de login moderna e responsiva**, utilizando os conceitos aprendidos sobre **HTML**, **CSS**, **responsividade**, **media queries** e **design mobile first**.
 
